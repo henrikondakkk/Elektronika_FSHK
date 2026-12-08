@@ -1,0 +1,4 @@
+Konfigurimi,Rezistenca,Vin (V),Vout (V),Rryma (A),Raporti (Vout/Vin)
+Burimi direkt,120 kΩ dhe 1.77 kΩ,11.69,,2.263,
+Lidhje në Seri,120 kΩ dhe 1.77 kΩ,11.69,3.93,0.0,0.3361847733105218
+Lidhje në Paralel,120 kΩ dhe 1.77 kΩ,11.69,11.36,2.256,0.9717707442258341
